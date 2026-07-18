@@ -27,7 +27,10 @@
         <!-- <span style="text-decoration: line-through red; font-size:large;">Rs.34,480 /-</span> -->
         <br>Rs.34,480 /-
       </h4>
+      <!-- Payment gateway disabled
       <a href="{{site.payment-links.ug-premium}}" class="block btn-danger px-2 py-1 text-white rounded">Buy Now</a>
+      -->
+      <span class="block btn-danger px-2 py-1 text-white rounded">Payment unavailable</span>
     </div>
   </div>
   {% for item in site.data.pricing-table.neet-ug %}
@@ -127,7 +130,10 @@
         class="btn btn-danger px-4 py-2 text-white mr-4"
         >Buy Basic</a
       > -->
+      <!-- Payment gateway disabled
       <a href="{{site.payment-links.ug-premium}}" class="btn btn-danger px-4 py-2 text-white">Buy Neet Guide</a>
+      -->
+      <span class="btn btn-danger px-4 py-2 text-white">Payment unavailable</span>
     </div>
   </div>
 </div>
@@ -152,7 +158,10 @@
           </span> -->
         <br>Rs.34,480 /-
       </h4>
+      <!-- Payment gateway disabled
       <a href="{{site.payment-links.pg-premium}}" class="block btn-danger px-2 py-1 text-white rounded">Buy Now</a>
+      -->
+      <span class="block btn-danger px-2 py-1 text-white rounded">Payment unavailable</span>
     </div>
   </div>
   {% for item in site.data.pricing-table.neet-pg %}
@@ -252,7 +261,10 @@
         class="btn btn-danger px-4 py-2 text-white mr-4"
         >Buy Basic</a
       > -->
+      <!-- Payment gateway disabled
       <a href="{{site.payment-links.pg-premium}}" class="btn btn-danger px-4 py-2 text-white">Buy Neet Guide</a>
+      -->
+      <span class="btn btn-danger px-4 py-2 text-white">Payment unavailable</span>
     </div>
   </div>
 </div>
@@ -513,8 +525,11 @@
               <h2 class="table-header">NEET UG</h2>
               <h3>(Premium Package)</h3>
               <h2 class="price">Rs. 24980 +GST = 29476</h2>
+              <!-- Payment gateway disabled
               <a title="Buy neet under graduate package" class="btn btn-danger px-4"
                 href="{{site.payment-links.ug-premium}}" target="_blank">Buy Now</a>
+              -->
+              <span class="btn btn-danger px-4">Payment unavailable</span>
             </div>
             {% assign premium-ug-pack = site.data.pricing-table.neet-ug %} {%
             for item in premium-ug-pack %}{% if item.hideonphone != true %}
@@ -593,8 +608,11 @@
               <h2 class="table-header">NEET PG</h2>
               <h3>(Premium Package)</h3>
               <h2 class="price">Rs. 24980 +GST = 29476</h2>
+              <!-- Payment gateway disabled
               <a title="Buy neet post graduate counselling package" class="btn btn-danger px-4"
                 href="{{site.payment-links.pg-premium}}" target="_blank">Buy Now</a>
+              -->
+              <span class="btn btn-danger px-4">Payment unavailable</span>
             </div>
             {% assign premium-pg-pack = site.data.pricing-table.neet-pg %} {%
             for item in premium-pg-pack %} {% if item.hideonphone != true %}

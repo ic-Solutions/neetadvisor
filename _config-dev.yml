@@ -4,8 +4,9 @@ url: https://neetadvisor.com
 
 permalink: /blog/:title/
 
-rzp-key: rzp_live_5l5MyQbw9aux1L
-#rzp-neet-key: rzp_live_LLG1Bxq7atk0FU
+# Razorpay payment gateway disabled
+# rzp-key: rzp_live_5l5MyQbw9aux1L
+# rzp-neet-key: rzp_live_LLG1Bxq7atk0FU
 
 sass:
   sass_dir: /assets/css/_sass

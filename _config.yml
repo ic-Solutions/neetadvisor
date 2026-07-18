@@ -4,14 +4,15 @@ url: https://neetadvisor.com
 
 permalink: /blog/:title/
 
-rzp-key: rzp_live_5l5MyQbw9aux1L
-#rzp-neet-key: rzp_live_LLG1Bxq7atk0FU
+# Razorpay payment gateway disabled
+# rzp-key: rzp_live_5l5MyQbw9aux1L
+# rzp-neet-key: rzp_live_LLG1Bxq7atk0FU
 
-payment-links:
-  ug-basic: https://rzp.io/l/neet-ug-basic-package
-  ug-premium: https://rzp.io/l/neet-advisor-ug-guide
-  pg-basic: https://rzp.io/l/neet-advisor-pg-basic
-  pg-premium: https://rzp.io/l/neet-advisor-pg-guide
+# payment-links:
+#   ug-basic: https://rzp.io/l/neet-ug-basic-package
+#   ug-premium: https://rzp.io/l/neet-advisor-ug-guide
+#   pg-basic: https://rzp.io/l/neet-advisor-pg-basic
+#   pg-premium: https://rzp.io/l/neet-advisor-pg-guide
 
 sass:
   sass_dir: /assets/css/_sass
