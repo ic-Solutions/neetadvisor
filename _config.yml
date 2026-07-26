@@ -9,10 +9,10 @@ permalink: /blog/:title/
 # rzp-neet-key: rzp_live_LLG1Bxq7atk0FU
 
 payment-links:
-  ug-basic: https://pages.razorpay.com/NEETUGGUIDE
-  ug-premium: https://pages.razorpay.com/NEETUGGUIDE
-  pg-basic: https://rzp.io/l/NEETPGGUIDE
-  pg-premium: https://rzp.io/l/NEETPGGUIDE
+  ug-basic: https://rzp.io/rzp/UGGUIDE
+  ug-premium: https://rzp.io/rzp/UGGUIDE
+  pg-basic: https://rzp.io/rzp/PGGUIDE
+  pg-premium: https://rzp.io/rzp/PGGUIDE
 
 sass:
   sass_dir: /assets/css/_sass
