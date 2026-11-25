@@ -62,7 +62,7 @@ Here's what some students and alumni have to say about their experience at Kastu
 
 ## Your Partner in NEET Counselling: NEET advisor
 
-At NEET advisor, with over 18 years of experience in NEET Counselling, we are dedicated to helping you turn your dreams into reality. Our expert counsellors will guide you through every step of the admission process, ensuring you secure admission to a top-tier medical college based on your NEET score and rank.
+At NEET advisor, with over 20 years of experience in NEET Counselling, we are dedicated to helping you turn your dreams into reality. Our expert counsellors will guide you through every step of the admission process, ensuring you secure admission to a top-tier medical college based on your NEET score and rank.
 
 We handle the intricacies of the admission process, allowing you to focus entirely on your NEET preparation.
 
