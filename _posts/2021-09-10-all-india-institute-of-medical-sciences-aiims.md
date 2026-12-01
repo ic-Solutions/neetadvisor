@@ -7,8 +7,8 @@ meta:
     content: AIIMS, All India Institute of Medical Sciences, autonomous medical institute, AIIMS 1956, healthcare excellence India
   - name: description
     content: AIIMS was established in 1956 as an autonomous institute to lead and improve all aspects of healthcare.
-image: /assets/images/blog/aiims.webp
-thumbimage: /assets/images/blog/thumb/aiims.webp
+image: /assets/images/13_aiims.jpg
+thumbimage: /assets/images/13_aiims.jpg
 layout: post
 author: NEET Advisor
 ---
