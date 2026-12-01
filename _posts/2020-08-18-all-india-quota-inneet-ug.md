@@ -1,7 +1,7 @@
 ---
 title: 15% All India Quota in NEETUG
-image: /assets/images/blog/aiq-15.webp
-thumbimage: /assets/images/blog/thumb/aiq-15.webp
+image: /assets/images/blog/17_All_ind_quota.jpg
+thumbimage: /assets/images/blog/17_All_ind_quota.jpg
 description: Clear the test to join counselling; admission depends on NEET 2020 reservation and your NEET UG rank.
 alt-tag: All India Quota. NEET AIQ percentage
 meta: 

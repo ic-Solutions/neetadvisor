@@ -1,7 +1,7 @@
 ---
 title: What after MBBS ?
-image: /assets/images/blog/what-after-mbbs-2025.webp
-thumbimage: /assets/images/blog/what-after-mbbs-2025.webp
+image: /assets/images/blog/5-what-after-mbbs.jpg
+thumbimage: /assets/images/blog/5-what-after-mbbs.jpg
 description: NEET Advisor offers expert guidance for NEET PG counselling and admissions, helping students secure the best postgraduate college options
 layout: post
 author: NEET Advisor

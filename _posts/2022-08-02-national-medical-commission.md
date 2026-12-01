@@ -1,7 +1,7 @@
 ---
 title: National Medical Commission (NMC)
-image: /assets/images/blog/NMC-POST.webp
-thumbimage: /assets/images/blog/thumb/NMC-POST.webp
+image: /assets/images/blog/9-national-medical-commision.jpg
+thumbimage: /assets/images/blog/9-national-medical-commision.jpg
 description: On 3rd February 2022, the NMC directed private medical colleges and deemed universities to charge government college-level fees for 50% of their seats.
 alt-tag: What are NMC fees rules?
 layout: post

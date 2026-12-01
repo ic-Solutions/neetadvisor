@@ -2,8 +2,8 @@
 title: NEET COUNSELLING - Seminars/Webinars and Workshops by NEET ADVISOR
 description: Once the NEET results are out, students and parents quickly shift focus to planning for the crucial counselling and admission process.
 alt-tag: neet-counselling
-image: /assets/images/blog/2025-03-01-neet-counselling.jpg
-thumbimage: /assets/images/blog/2025-03-01-neet-counselling.jpg
+image: /assets/images/blog/6-neet-councelling-seminaar.jpg
+thumbimage: /assets/images/blog/6-neet-councelling-seminaar.jpg
 layout: post
 author: NEET Advisor
 meta: 

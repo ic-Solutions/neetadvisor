@@ -1,7 +1,7 @@
 ---
 title: Central Universities
-image: /assets/images/blog/central_universities.webp
-thumbimage: /assets/images/blog/thumb/central_universities.webp
+image: /assets/images/blog/11-central-university.jpg
+thumbimage: /assets/images/blog/11-central-university.jpg
 description: This blog covers central universities what they are, how many exist in India, their reservation policies, and the documents needed for counselling.
 alt-tag: What is central university. UGC recognized university.
 meta: 

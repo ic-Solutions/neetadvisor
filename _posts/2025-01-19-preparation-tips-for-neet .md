@@ -2,8 +2,8 @@
 title: "Preparation tips for NEET"
 description: "NEET aspirants must prepare well, manage time efficiently, and handle exam pressure. With rising applicants each year, competition continues to grow."
 alt-tag: Preparation tips for NEET.
-image: /assets/images/blog/preparation-tips-for-neet-2025.webp
-thumbimage: /assets/images/blog/thumb/preparation-tips-for-neet-2025.webp
+image: /assets/images/blog/7-prepeartion-tips-for-neet.jpg
+thumbimage: /assets/images/blog/7-prepeartion-tips-for-neet.jpg
 layout: post
 author: NEET Advisor
 ---
