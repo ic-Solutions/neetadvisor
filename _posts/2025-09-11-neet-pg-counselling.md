@@ -1,7 +1,8 @@
 ---
 title: "NEET PG Counselling"
-image: /assets/images/blog/all-about-neet-pg-counselling.jpg
-thumbimage: /assets/images/blog/all-about-neet-pg-counselling.jpg
+
+image: /assets/images/blog/latest-thumbnails/1.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/1.jpg
 description: NEET PG is India's primary entrance exam for determining qualification and rank for postgraduate medical studies. It is conducted each year by the National Board of Examinations and has replaced the former AIPGMEE exam.
 alt-tag: A complete guide to the NEET PG 2025 counselling process, detailing the steps from registration to medical college admission in India
 layout: post
