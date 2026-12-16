@@ -26,7 +26,7 @@
                         >
                           <img
                             class="footer-logo"
-                            src="/assets/images/logo-footer-tagline-new.png"
+                            src="{{site.data.main.logo}}"
                             alt="{{site.data.main.title}}"
                             height="240"
                             width="240"
@@ -89,22 +89,6 @@
                       >
                       <a title="Contact neet counsellor" href="tel:+91-8587888229"
                         >&nbsp; +91 85878 88229</a
-                      >
-                    </div>
-                    <div class="dt-sc-contact-info" data-delay="0">
-                      <a
-                        title="Contact neet counsellor"
-                        href="{{site.data.main.address-delhi}}"
-                        ><i class="fa fa-map-marker mr-2"></i>US 1 & 2, Ground Floor, U.S.
-                        Complex, Jasola, Delhi-110076</a
-                      >
-                    </div>
-                    <div class="dt-sc-contact-info" data-delay="0">
-                      <a
-                        title="Contact neet counsellor"
-                        href="{{site.data.main.address-mumbai}}"
-                        ><i class="fa fa-map-marker mr-2"></i>No. 810, B Wing,
-                        Kanakia Wall Street, Andheri East, Mumbai-400093</a
                       >
                     </div>
                     <div
@@ -207,6 +191,22 @@
                 </div>
               </div>
             </div>
+            <section class="footer-offices" aria-labelledby="footer-offices-title">
+              <h3 id="footer-offices-title">Our Offices</h3>
+              <div class="footer-offices-grid">
+                {% for office in site.data.main.offices %}
+                <div class="footer-office">
+                  <h4>{{ office.name }}</h4>
+                  <address>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query={{ office.address | url_encode }}" target="_blank" rel="noopener noreferrer" aria-label="Directions to {{ office.name }}">
+                      <i class="fa fa-map-marker" aria-hidden="true"></i>
+                      {{ office.address }}
+                    </a>
+                  </address>
+                </div>
+                {% endfor %}
+              </div>
+            </section>
           </div>
         </div>
       </div>
@@ -230,8 +230,7 @@
                     <div class="wpb_text_column wpb_content_element">
                       <div class="wpb_wrapper pl-2 text-center">
                         <p style="font-family: Poppins; font-size: 24px; font-weight: 700; letter-spacing: 0.5px;">
-                          All Rights Reserved Copyright NEET Advisor ©
-                          {{site.data.keywords.neet-year}}
+                          All Rights Reserved Copyright NEET Advisor © 2026
                         </p>
                         <p>
                           <a

@@ -1,5 +1,12 @@
 title: NEET Advisor
 
-address-delhi: https://www.google.com/maps/dir/12.9794048,77.5979008/NEET+ADVISOR,+US+1+&+2,+Ground+Floor,+US+complex,+Jasola,+Delhi+110076
-address-mumbai: https://www.google.com/maps/dir//Kanakia+Wall+Street,+Chakala,+Andheri+-+Kurla+Rd,+Hanuman+Nagar,+Andheri+East,+Mumbai,+Maharashtra+400093
-logo: /assets/images/logos/Neet-Advisor-new-logo.webp
+offices:
+  - name: Delhi Head office
+    address: "US 1 & 2, Ground Floor, U.S. Complex, Jasola, Delhi 110076"
+  - name: Delhi Branch office
+    address: "A1/24, 4th floor, Janakpuri, New Delhi 110058"
+  - name: Mumbai office
+    address: "B-810, Wall Street, Andheri East, Mumbai 400093"
+  - name: Navi Mumbai Office
+    address: "D-504, Tower 2 L&T, Seawoods Grand Central, Navi Mumbai 400706"
+logo: /assets/images/neet-advisor-logo-2026.png
