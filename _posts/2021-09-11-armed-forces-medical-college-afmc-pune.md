@@ -2,8 +2,8 @@
 title: Armed Forces Medical Colleges, Pune
 description: This blog provides key details about AFMC NEET 2021 counselling and how it differs from other universities.
 alt-tag: Defence medical college. Armed Forces Medical College.
-image: /assets/images/blog/12_afmc_pune.jpg
-thumbimage: /assets/images/blog/12_afmc_pune.jpg
+image: /assets/images/blog/latest-thumbnails/12.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/12.jpg
 layout: post
 author: NEET Advisor
 ---

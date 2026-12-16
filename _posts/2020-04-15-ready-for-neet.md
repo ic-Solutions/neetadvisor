@@ -1,7 +1,7 @@
 ---
 title: Are you ready for NEET ?
-image: /assets/images/blog/18_are_you_ready_for_neet.jpg
-thumbimage: /assets/images/blog/18_are_you_ready_for_neet.jpg
+image: /assets/images/blog/latest-thumbnails/18.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/18.jpg
 description: How tough is it to prepare for an exam? How long does it take to make it through? Is it a single step procedure? Or does it have multiple layers? With increasing competition, the chances of making it through NEET in itself is quite tough. It is not just about hard work and burning overnight oil now.
 alt-tag: Neet preparation checklist. How to prepare.
 layout: post

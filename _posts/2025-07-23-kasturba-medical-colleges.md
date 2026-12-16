@@ -1,7 +1,7 @@
 ---
 title: "Kasturba Medical Colleges: Your Gateway to Quality Medical Education"
-image: /assets/images/blog/2-kasturba-medical-college.jpg
-thumbimage: /assets/images/blog/2-kasturba-medical-college.jpg
+image: /assets/images/blog/latest-thumbnails/2.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/2.jpg
 description: Kasturba Medical Colleges (KMC) in Manipal and Mangalore offer top-tier medical education, consistently ranking among India's best. Gain comprehensive knowledge for your NEET journey with expert guidance from NEET advisor.
 alt-tag: kasturba medical college manipal campus view 
 layout: post

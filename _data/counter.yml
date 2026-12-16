@@ -1,8 +1,8 @@
-- count: 700000
+- count: 1200000
   image: /assets/images/icons8-ios-100.png
   text: Students Positively Impacted
 
-- count: 450000
+- count: 800000
   image: /assets/images/icons8-comments-52.png
   text: Counselling one to one
 
@@ -10,6 +10,6 @@
 #   image: /assets/images/icons8-ios-100-1.png
 #   text: Successful Clients
 
-- count: 3000
+- count: 5000
   image: /assets/images/icons8-training-100.png
   text: Seminars/Webinars
