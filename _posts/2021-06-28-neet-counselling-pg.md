@@ -1,7 +1,7 @@
 ---
 title: NEET Counselling (PG)
-image: /assets/images/blog/15_neet_councelling_pg.jpg
-thumbimage: /assets/images/blog/15_neet_councelling_pg.jpg
+image: /assets/images/blog/latest-thumbnails/15.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/15.jpg
 description: The National Eligibility cum Entrance Test Post Graduate, abbreviated as NEET PG is the main qualifying entrance and rank determining exam held in India.
 alt-tag: What is NEET PG? Is PG NEET required?
 layout: post

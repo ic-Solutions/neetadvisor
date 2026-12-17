@@ -1,7 +1,7 @@
 ---
 title: How to overcome NEET stress?
-image: /assets/images/blog/4-management.jpg
-thumbimage: /assets/images/blog/4-management.jpg
+image: /assets/images/blog/latest-thumbnails/4.jpg
+thumbimage: /assets/images/blog/latest-thumbnails/4.jpg
 description: National exams often bring intense anxiety, as the number of applicants skyrockets while the success rate plummets, creating added stress for candidates
 alt-tag: How to overcome NEET stress?
 layout: post
